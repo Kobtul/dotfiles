@@ -2,6 +2,12 @@
   "$schema": "https://opencode.ai/config.json",
   "autoupdate": false,
   "plugin": ["opencode-websearch"],
+  "mcp": {
+    "sharp-search": {
+      "type": "local",
+      "command": ["podman", "run", "-i", "--rm", "--pull=newer", "ghcr.io/belluxx/sharp-search-mcp"]
+    }
+  },
   "permission": {
     "bash": {
       "*": "allow",
