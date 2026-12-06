@@ -22,6 +22,7 @@ adopt = true
 "brew-cask:font-jetbrains-mono-nerd-font" = "latest"
 
 [tools]
+"cargo:cargo-ndk" = "latest"
 "github:MitMaro/git-interactive-rebase-tool" = "latest"
 "github:dlvhdr/gh-dash" = "latest"
 "github:docker/buildx" = { version = "latest", rename_exe = "docker-buildx" }
@@ -39,6 +40,7 @@ docker-cli = "latest"
 fd = "latest"
 gh = "latest"
 git-lfs = "latest"
+go = "latest"
 gron = "latest"
 helm = "latest"
 hexyl = "latest"
@@ -50,6 +52,7 @@ lsd = "latest"
 node = "26"
 opencode = "latest"
 ripgrep = "latest"
+rust = "stable"
 sd = "latest"
 television = "latest"
 usage = "latest"
