@@ -49,6 +49,7 @@ _.path = [
 android-sdk = "latest"
 colima = "latest"
 "github:docker/docker-credential-helpers" = { version = "latest", matching = "osxkeychain-v", rename_exe = "docker-credential-osxkeychain" }
+htmlq = "latest"
 lima = "latest"
 
 [bootstrap.hooks]
