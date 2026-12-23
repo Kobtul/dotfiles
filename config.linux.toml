@@ -8,10 +8,14 @@ post-packages = "command -v fc-cache >/dev/null && fc-cache -f ~/.local/share/fo
 
 [bootstrap.packages]
 "apt:fish" = "latest"
+"apt:podman" = "latest"
+"apt:wl-clipboard" = "latest"
 "dnf:fish" = "latest"
+"dnf:podman" = "latest"
+"dnf:wl-clipboard" = "latest"
 
 [dotfiles]
-"~".exclude = ["Library"]
+"~".exclude = ["Library", ".config/karabiner"]
 
 [env]
 CLAUDE_CODE_SHELL = "/bin/bash"

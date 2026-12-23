@@ -20,6 +20,7 @@ login_shell = "/opt/homebrew/bin/fish"
 "brew-cask:mitmproxy" = "latest"
 "brew-cask:monitorcontrol" = "latest"
 "brew-cask:opencode-desktop" = "latest"
+"brew-cask:paseo" = "latest"
 "brew-cask:podman-desktop" = "latest"
 "brew-cask:puremac" = "latest"
 "brew-cask:temurin" = "latest"
@@ -39,13 +40,16 @@ DOCKER_HOST = "unix://{{ env.HOME }}/.config/colima/default/docker.sock"
 _.path = [
     "/opt/homebrew/bin",
     "/opt/homebrew/sbin",
+    "/Applications/Paseo.app/Contents/Resources/bin/",
 ]
 
 [tools]
 "github:ip7z/7zip" = { version = "latest", asset_pattern = "7z*-mac.tar.xz" }
 "http:ssh-copy-id" = { version = "10.2p1", url = "https://raw.githubusercontent.com/openssh/openssh-portable/V_10_2_P1/contrib/ssh-copy-id" }
 android-sdk = "latest"
+colima = "latest"
 "github:docker/docker-credential-helpers" = { version = "latest", matching = "osxkeychain-v", rename_exe = "docker-credential-osxkeychain" }
+lima = "latest"
 
 [bootstrap.hooks]
 post-tools = "yes | mise x android-sdk -- sdkmanager platform-tools >/dev/null"

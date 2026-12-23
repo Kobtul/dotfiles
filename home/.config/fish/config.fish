@@ -26,6 +26,10 @@ if command -v pbcopy &>/dev/null
     abbr cbc pbcopy
     abbr cbp pbpaste
     alias cwd "pwd | tr -d '\n' | pbcopy"
+else if command -v wl-copy &>/dev/null
+    abbr cbc wl-copy
+    abbr cbp wl-paste
+    alias cwd "pwd | tr -d '\n' | wl-copy"
 end
 
 # Colorized man output

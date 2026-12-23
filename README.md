@@ -12,8 +12,8 @@ curl https://mise.run | sh
 
 ## Agent skills
 
-The skills in `home/.agents/skills/` go to `~/.agents/skills` (Codex, OpenCode)
-and to `~/.claude/skills` (Claude Code).
+The skills in `home/.agents/skills/` go to `~/.agents/skills` (Antigravity,
+Codex, OpenCode) and to `~/.claude/skills` (Claude Code).
 
 | Skill | What it does | Source |
 | --- | --- | --- |

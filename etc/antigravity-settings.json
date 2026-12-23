@@ -1,0 +1,50 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/settings.json",
+  "agentMode": "auto",
+  "enableTerminalSandbox": true,
+  "altScreenMode": "always",
+  "colorScheme": "terminal",
+  "notifications": true,
+  "usageIndicators": [
+    "context",
+    "quota",
+    "reset"
+  ],
+  "permissions": {
+    "ask": [
+      "command(git push)",
+      "command(git reset --hard)",
+      "command(git clean)",
+      "command(gh pr create)",
+      "command(gh pr merge)",
+      "command(gh pr close)",
+      "command(gh pr comment)",
+      "command(gh pr review)",
+      "command(gh pr edit)",
+      "command(gh issue create)",
+      "command(gh issue close)",
+      "command(gh issue comment)",
+      "command(gh issue edit)",
+      "command(gh release create)",
+      "command(gh release edit)",
+      "command(gh release delete)",
+      "command(gh release upload)",
+      "command(gh repo create)",
+      "command(gh repo edit)",
+      "command(gh repo rename)",
+      "command(gh repo archive)",
+      "command(gh repo fork)",
+      "command(gh repo sync)",
+      "command(gh api)",
+      "command(mise dot apply)",
+      "command(mise bs)",
+      "command(mise bootstrap)"
+    ],
+    "deny": [
+      "command(git push --force)",
+      "command(git push --force-with-lease)",
+      "command(git push -f)",
+      "command(gh repo delete)"
+    ]
+  }
+}

@@ -4,8 +4,12 @@ This repo is one user's global mise config and dotfiles. Read this file when
 you change the dotfiles.
 
 `etc/AGENTS.md` is the user-global agent instructions. It is deployed to
-`~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md` and `~/.config/opencode/AGENTS.md`.
-Change it only when the task is about those instructions.
+`~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`, `~/.config/opencode/AGENTS.md`
+and `~/.gemini/AGENTS.md`. Change it only when the task is about those
+instructions.
+
+`etc/antigravity-settings.json` merges Antigravity CLI defaults and command
+guardrails into `~/.gemini/antigravity-cli/settings.json`.
 
 If `HANDOFF.md` exists, read it before anything else and keep it current. It is
 git-ignored.
@@ -90,8 +94,8 @@ and tap URLs; it is not a reason to install Homebrew.
 
 ## Platforms
 
-The config must be correct on macOS and on Linux, mainly headless Linux (VMs).
-Do not add a setting to `config.toml` unless it is portable. Put
+The config must be correct on macOS and on Linux (Fedora Asahi desktop and
+headless VMs). Do not add a setting to `config.toml` unless it is portable. Put
 platform-specific settings in `config.macos.toml` or `config.linux.toml`.
 
 ## Writing
